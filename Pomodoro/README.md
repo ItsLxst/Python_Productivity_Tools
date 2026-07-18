@@ -1,4 +1,4 @@
-# 🍅 Kaoruko Focus Pomodoro
+# ⏳ Kaoruko Focus Pomodoro
 
 A beautifully themed Pomodoro timer desktop application built with Python's `tkinter` module. Featuring a custom warm pastel color palette (Cream, Sage Green, Sakura Pink) and dynamic images of *The Fragrant Flower Blooms with Dignity* (Kaoruko Waguri), this app is designed to make studying or working both productive and visually relaxing.
 
